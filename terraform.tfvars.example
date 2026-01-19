@@ -1,0 +1,18 @@
+# Terraform variables file - COPY TO terraform.tfvars AND FILL IN YOUR VALUES
+# NEVER commit terraform.tfvars to version control!
+
+# Resource prefix for all resources (3-4 chars recommended)
+prefix = "demo"
+
+# Service Principal credentials for deployment
+# Create with: az ad sp create-for-rbac --name "sp-vwan-terraform" --role Contributor --scopes /subscriptions/<hub-sub-id> /subscriptions/<spoke-sub-id>
+client_id     = "00000000-0000-0000-0000-000000000000"
+client_secret = "your-client-secret-here"
+tenant_id     = "00000000-0000-0000-0000-000000000000"
+
+# Subscription IDs
+hub_subscription_id   = "00000000-0000-0000-0000-000000000000"
+spoke_subscription_id = "00000000-0000-0000-0000-000000000000"
+
+# Location
+location = "westeurope"
